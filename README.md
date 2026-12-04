@@ -23,7 +23,19 @@ An FPGA port of the **Data East DECO-16** (`jtcninja`) arcade hardware core for 
    - `SD:/cores/yank.deco16/core.json`
    - `SD:/cores/yank.deco16/files.json`
    - `SD:/cores/yank.deco16/settings.json`
-3. Place your MRA-generated `.rom` files on the SD card and launch **Data East DECO-16** from the Game Bub menu.
+3. Copy your generated `.rom` files to the SD card and launch **Data East DECO-16** from the Game Bub menu.
+
+## Generating ROM Files (`.rom`)
+This core uses standard MiSTer/JOTEGO `.rom` images built from MAME ROM sets via `.mra` files:
+1. Download the corresponding `.mra` files from [jotego/jtbin](https://github.com/jotego/jtbin/tree/master/mra).
+2. Obtain the matching MAME `.zip` ROM sets (e.g. `edrandy.zip`, `cninja.zip`, `cbuster.zip`, `vaportra.zip`, `darkseal.zip`).
+3. Use [mra-tools-c](https://github.com/sebdel/mra-tools-c) (or the MiSTer `mra` utility) to build the `.rom` file:
+
+```bash
+mra -z /path/to/mame_roms "The Cliffhanger - Edward Randy.mra"
+```
+
+4. Copy the resulting `.rom` file to your Game Bub SD card.
 
 ## Building from Source
 Requires **Mill**, **Chisel**, and **AMD Vivado** configured for `gamebub_rev4`:
