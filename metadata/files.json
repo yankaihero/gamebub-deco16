@@ -1,0 +1,17 @@
+{
+  "files": [
+    {
+      "id": 0,
+      "label": "DECO-16 ROM",
+      "extensions": [
+        "rom",
+        "dec"
+      ],
+      "user_selected": true,
+      "optional": false,
+      "read_only": true,
+      "address": "0x10000000",
+      "max_size": "0x02000000"
+    }
+  ]
+}

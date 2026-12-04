@@ -1,0 +1,9 @@
+build/
+out/
+.mill/
+*.log
+*.jou
+*.str
+*.bit
+.Xil/
+.DS_Store

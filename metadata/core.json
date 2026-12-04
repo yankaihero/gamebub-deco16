@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "yank.deco16",
+    "name": "Data East DECO-16",
+    "author": "MiSTer, yank",
+    "version": "1.0.0",
+    "release_date": "2026-12-04",
+    "license": "GPL-3.0-or-later",
+    "url": "https://github.com/yankaihero/gamebub-deco16"
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "Deco16Core-gamebub_rev4.bit"
+    }
+  ],
+  "min_firmware": "1.1.0-beta4"
+}
