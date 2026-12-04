@@ -17,7 +17,7 @@ An FPGA port of the **Data East DECO-16** (`jtcninja`) arcade hardware core for 
 - *Dark Seal / Gate of Doom* (`darkseal`)
 
 ## Installation
-1. Download the latest release zip from the **Releases** page.
+1. Download `yank.deco16-v1.0.0.zip` from the **Releases** page.
 2. Extract the `yank.deco16` folder to `/cores/` on your Game Bub SD card:
    - `SD:/cores/yank.deco16/Deco16Core-gamebub_rev4.bit`
    - `SD:/cores/yank.deco16/core.json`
@@ -26,20 +26,22 @@ An FPGA port of the **Data East DECO-16** (`jtcninja`) arcade hardware core for 
 3. Copy your generated `.rom` files to the SD card and launch **Data East DECO-16** from the Game Bub menu.
 
 ## Generating ROM Files (`.rom`)
-This core uses standard MiSTer/JOTEGO `.rom` images built from MAME ROM sets via `.mra` files:
-1. Download the corresponding `.mra` files from [jotego/jtbin](https://github.com/jotego/jtbin/tree/master/mra).
-2. Obtain the matching MAME `.zip` ROM sets (e.g. `edrandy.zip`, `cninja.zip`, `cbuster.zip`, `vaportra.zip`, `darkseal.zip`).
-3. Use [mra-tools-c](https://github.com/sebdel/mra-tools-c) (or the MiSTer `mra` utility) to build the `.rom` file:
 
+### Method 1: Windows One-Click Builder (Recommended)
+A standalone, dependency-free Windows batch script is provided at [`tools/build_roms.bat`](tools/build_roms.bat) (no external `mra.exe` or Python required):
+1. Download `tools/build_roms.bat` into a folder on your Windows PC.
+2. Place the `.mra` files (from [jotego/jtbin](https://github.com/jotego/jtbin/tree/master/mra)) and matching MAME `.zip` ROM sets (`edrandy.zip`, `cninja.zip`, `cbuster.zip`, `vaportra.zip`, `darkseal.zip`) into the **same folder**.
+3. Double-click `build_roms.bat`. All `.rom` images will be generated automatically in the `output\` subfolder.
+4. Copy the generated `.rom` files from `output\` to your Game Bub SD card.
+
+### Method 2: Command-Line (`mra-tools-c`)
+Alternatively, build `.rom` files via [mra-tools-c](https://github.com/sebdel/mra-tools-c):
 ```bash
 mra -z /path/to/mame_roms "The Cliffhanger - Edward Randy.mra"
 ```
 
-4. Copy the resulting `.rom` file to your Game Bub SD card.
-
 ## Building from Source
 Requires **Mill**, **Chisel**, and **AMD Vivado** configured for `gamebub_rev4`:
-
 ```bash
 ./mill root.buildCore --coreClass Deco16Core --target gamebub_rev4
 ```
