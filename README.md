@@ -47,6 +47,6 @@ Requires **Mill**, **Chisel**, and **AMD Vivado** configured for `gamebub_rev4`:
 ```
 
 ## Credits & License
-- Original FPGA core by **JOTEGO** (`jtcninja` / `jtframe`) and the **MiSTer FPGA** community.
+- Original FPGA core by **Andrea Bogazzi**, **JOTEGO** (`jtcninja` / `jtframe`) and the **MiSTer FPGA** community.
 - Game Bub rev 4 port by **yank**.
 - Licensed under **GPL-3.0-or-later**.
