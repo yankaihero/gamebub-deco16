@@ -30,7 +30,7 @@ An FPGA port of the **Data East DECO-16** (`jtcninja`) arcade hardware core for 
 ### Method 1: Windows One-Click Builder (Recommended)
 A standalone, dependency-free Windows batch script is provided at [`tools/build_roms.bat`](tools/build_roms.bat) (no external `mra.exe` or Python required):
 1. Download `tools/build_roms.bat` into a folder on your Windows PC.
-2. Place the `.mra` files (from [jotego/jtbin](https://github.com/jotego/jtbin/tree/master/mra)) and matching MAME `.zip` ROM sets (`edrandy.zip`, `cninja.zip`, `cbuster.zip`, `vaportra.zip`, `darkseal.zip`) into the **same folder**.
+2. Place the `.mra` files and matching MAME `.zip` ROM sets (`edrandy.zip`, `cninja.zip`, `cbuster.zip`, `vaportra.zip`, `darkseal.zip`) into the **same folder**.
 3. Double-click `build_roms.bat`. All `.rom` images will be generated automatically in the `output\` subfolder.
 4. Copy the generated `.rom` files from `output\` to your Game Bub SD card.
 
