@@ -1,6 +1,6 @@
 # Data East DECO-16 Core for Game Bub
 
-An FPGA port of the **Data East DECO-16** (`jtcninja`) arcade hardware core for the **Game Bub (rev 4)** handheld console, based on [jtcores by JOTEGO](https://github.com/jotego/jtcores).
+An FPGA port of the **Data East DECO-16** (`jtcninja`) arcade hardware core for the **Game Bub (rev 4)** handheld console, based on jtcninja by Andrea Bogazzi.
 
 ## Features
 - **Hardware**: Data East DECO-16 (`jtcninja` architecture)
